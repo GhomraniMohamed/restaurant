@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Les Palmiers Restaurant – A premium dining experience in Ali Mendjeli, Constantine, Algeria. Discover exquisite Mediterranean and Algerian cuisine in an elegant atmosphere." />
+  <meta name="keywords" content="restaurant Constantine, Les Palmiers, fine dining Algeria, Mediterranean cuisine, Algerian cuisine, Ali Mendjeli" />
+  <meta property="og:title" content="Les Palmiers Restaurant – Constantine, Algeria" />
+  <meta property="og:description" content="Premium dining in the heart of Constantine. Mediterranean & Algerian cuisine." />
+  <meta property="og:type" content="website" />
+  <title>Les Palmiers | Fine Dining – Constantine, Algeria</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-icon"><i class="fas fa-leaf"></i></span>
+        <span class="loader-name">Les Palmiers</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Les Palmiers – Home">
+        <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+        <span class="logo-text">Les <strong>Palmiers</strong></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <button id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="#reservation" class="btn-reserve">Reserve a Table</a>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#menu" class="mobile-link">Menu</a></li>
+        <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="#reservation" class="mobile-link btn-mobile-reserve">Reserve a Table</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero" aria-label="Hero">
+      <!-- Background image via CSS; decorative overlay -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="hero-eyebrow"><span class="gold-line"></span> Constantine, Algeria <span class="gold-line"></span></p>
+        <h1 class="hero-headline">A Premium Dining<br /><em>Experience</em> in Constantine</h1>
+        <p class="hero-sub">Where Mediterranean elegance meets the soul of Algerian cuisine — crafted from the finest local ingredients, served with timeless hospitality.</p>
+        <div class="hero-actions">
+          <a href="#reservation" class="btn btn-gold">Reserve a Table</a>
+          <a href="#menu" class="btn btn-outline">Explore Menu</a>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about section-pad" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Image collage -->
+          <div class="about-images reveal">
+            <div class="img-main">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Elegant interior of Les Palmiers Restaurant" loading="lazy" />
+            </div>
+            <div class="img-accent">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" alt="Signature dish at Les Palmiers" loading="lazy" />
+            </div>
+            <div class="about-badge" aria-label="Est. 2008">
+              <span class="badge-year">Est.</span>
+              <strong>2008</strong>
+            </div>
+          </div>
+
+          <!-- Text -->
+          <div class="about-text reveal">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 id="about-title" class="section-title">Where Every Meal<br />Tells a Story</h2>
+            <p class="about-lead">Nestled in the heart of Ali Mendjeli, Les Palmiers has been Constantine's destination for exceptional dining since 2008.</p>
+            <p>We believe that a great meal is the sum of its moments — the flicker of candlelight, the aromas drifting from the kitchen, the warmth of attentive service. Our chefs draw from the rich culinary traditions of Algeria and the broader Mediterranean, balancing heritage with contemporary refinement.</p>
+            <p>Every dish is prepared with market-fresh ingredients sourced from local producers across eastern Algeria, ensuring flavours that are authentic, seasonal, and alive.</p>
+            <ul class="about-features" aria-label="Key features">
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Mediterranean &amp; Algerian fusion cuisine</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Locally sourced, seasonal ingredients</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Intimate family &amp; corporate dining</li>
+              <li><i class="fas fa-check-circle" aria-hidden="true"></i> Award-winning hospitality team</li>
+            </ul>
+            <a href="#reservation" class="btn btn-gold">Reserve Your Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats" aria-label="Restaurant statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="12500">0</span><span class="stat-sym">+</span>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="16">0</span>
+            <p>Years of Excellence</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="84">0</span>
+            <p>Signature Dishes</p>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-num" data-target="42">0</span>
+            <p>Professional Staff</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu" class="menu section-pad" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Culinary Selection</p>
+          <h2 id="menu-title" class="section-title">Our Menu</h2>
+          <p class="section-sub">Crafted with passion, plated with precision.</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-cat="starters">Starters</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="mains">Main Courses</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="seafood">Seafood</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="grilled">Grilled</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="traditional">Algerian</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="desserts">Desserts</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-cat="drinks">Drinks</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid" id="menuGrid" role="tabpanel">
+
+          <!-- STARTERS -->
+          <article class="menu-card reveal" data-cat="starters">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80" alt="Bruschetta Royale" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Starter</span>
+              <h3>Bruschetta Royale</h3>
+              <p>Toasted sourdough, heirloom tomatoes, fresh basil &amp; aged balsamic.</p>
+              <div class="menu-footer"><span class="price">1 200 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="starters">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=400&q=80" alt="Creamy Mushroom Soup" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Starter</span>
+              <h3>Creamy Wild Mushroom Soup</h3>
+              <p>Foraged mushrooms, truffle oil, fresh cream &amp; chive.</p>
+              <div class="menu-footer"><span class="price">1 100 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="starters">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=400&q=80" alt="Mezze Platter" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Starter</span>
+              <h3>Algerian Mezze Platter</h3>
+              <p>Taktouka, méchoui dip, olive tapenade &amp; fresh khobz.</p>
+              <div class="menu-footer"><span class="price">1 500 DA</span></div>
+            </div>
+          </article>
+
+          <!-- MAINS -->
+          <article class="menu-card reveal" data-cat="mains">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1529059997568-3d847b1154f0?w=400&q=80" alt="Pan-Seared Duck Breast" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Main</span>
+              <h3>Pan-Seared Duck Breast</h3>
+              <p>Orange jus, wilted spinach, roasted baby potatoes &amp; microgreens.</p>
+              <div class="menu-footer"><span class="price">3 200 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="mains">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80" alt="Lamb Rack Provençal" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Main</span>
+              <h3>Rack of Lamb Provençal</h3>
+              <p>Herb-crusted lamb, ratatouille, saffron jus &amp; grilled vegetables.</p>
+              <div class="menu-footer"><span class="price">4 500 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="mains">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&q=80" alt="Stuffed Chicken Supreme" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Main</span>
+              <h3>Stuffed Chicken Supreme</h3>
+              <p>Spinach &amp; ricotta-stuffed breast, saffron cream sauce, truffle fries.</p>
+              <div class="menu-footer"><span class="price">2 800 DA</span></div>
+            </div>
+          </article>
+
+          <!-- SEAFOOD -->
+          <article class="menu-card reveal" data-cat="seafood">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&q=80" alt="Grilled Sea Bass" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Seafood</span>
+              <h3>Grilled Loup de Mer</h3>
+              <p>Whole sea bass, chermoula marinade, roasted fennel &amp; lemon butter.</p>
+              <div class="menu-footer"><span class="price">3 800 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="seafood">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=400&q=80" alt="King Prawn Linguine" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Seafood</span>
+              <h3>King Prawn Linguine</h3>
+              <p>Sautéed tiger prawns, white wine, garlic, cherry tomatoes &amp; basil.</p>
+              <div class="menu-footer"><span class="price">3 400 DA</span></div>
+            </div>
+          </article>
+
+          <!-- GRILLED -->
+          <article class="menu-card reveal" data-cat="grilled">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&q=80" alt="Premium Ribeye Steak" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Grilled</span>
+              <h3>Premium Ribeye Steak</h3>
+              <p>300g dry-aged ribeye, compound butter, hand-cut chips &amp; green salad.</p>
+              <div class="menu-footer"><span class="price">5 200 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="grilled">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1544025162-d76594e8c9f9?w=400&q=80" alt="Mixed Grill Platter" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Grilled</span>
+              <h3>Mixed Grill Platter</h3>
+              <p>Kofta, merguez, chicken skewers, lamb chop &amp; smoky harissa sauce.</p>
+              <div class="menu-footer"><span class="price">4 800 DA</span></div>
+            </div>
+          </article>
+
+          <!-- TRADITIONAL ALGERIAN -->
+          <article class="menu-card reveal" data-cat="traditional">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?w=400&q=80" alt="Couscous Royal" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Algerian</span>
+              <h3>Couscous Royal</h3>
+              <p>Fine semolina, slow-braised lamb shank, seven-vegetable broth &amp; spiced merguez.</p>
+              <div class="menu-footer"><span class="price">3 600 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="traditional">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80" alt="Chorba Frik" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Algerian</span>
+              <h3>Chorba Frik</h3>
+              <p>Traditional lamb &amp; freekeh soup, tomato broth, cilantro &amp; fresh lemon.</p>
+              <div class="menu-footer"><span class="price">1 200 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="traditional">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=400&q=80" alt="Tajine Zitoune" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Algerian</span>
+              <h3>Tajine Zitoune</h3>
+              <p>Chicken slow-cooked with green olives, preserved lemon &amp; ras el hanout.</p>
+              <div class="menu-footer"><span class="price">2 900 DA</span></div>
+            </div>
+          </article>
+
+          <!-- DESSERTS -->
+          <article class="menu-card reveal" data-cat="desserts">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=400&q=80" alt="Crème Brûlée" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Dessert</span>
+              <h3>Crème Brûlée à la Rose</h3>
+              <p>Classic vanilla custard with a caramelised crust &amp; edible rose petals.</p>
+              <div class="menu-footer"><span class="price">900 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="desserts">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80" alt="Baklava Trio" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Dessert</span>
+              <h3>Baklava Trio</h3>
+              <p>Pistachio, almond &amp; walnut baklava with orange blossom honey.</p>
+              <div class="menu-footer"><span class="price">800 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="desserts">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Chocolate Fondant" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Dessert</span>
+              <h3>Dark Chocolate Fondant</h3>
+              <p>Warm 72% cacao fondant, Madagascan vanilla ice cream &amp; praline soil.</p>
+              <div class="menu-footer"><span class="price">1 000 DA</span></div>
+            </div>
+          </article>
+
+          <!-- DRINKS -->
+          <article class="menu-card reveal" data-cat="drinks">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Signature Mocktail" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Drink</span>
+              <h3>Palmiers Signature Mocktail</h3>
+              <p>Pomegranate, mint, rose water &amp; sparkling water.</p>
+              <div class="menu-footer"><span class="price">700 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="drinks">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=80" alt="Algerian Mint Tea" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Drink</span>
+              <h3>Algerian Mint Tea</h3>
+              <p>Traditional green tea with fresh spearmint &amp; a twist of lemon.</p>
+              <div class="menu-footer"><span class="price">400 DA</span></div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-cat="drinks">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=400&q=80" alt="Fresh Pressed Juice" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-tag">Drink</span>
+              <h3>Fresh Pressed Orange Juice</h3>
+              <p>100% Algerian oranges, cold-pressed daily, served over ice.</p>
+              <div class="menu-footer"><span class="price">500 DA</span></div>
+            </div>
+          </article>
+
+        </div><!-- /menu-grid -->
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery" class="gallery section-pad" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Visual Story</p>
+          <h2 id="gallery-title" class="section-title">A Feast for the Eyes</h2>
+        </div>
+        <div class="masonry-grid" id="galleryGrid">
+
+          <button class="masonry-item tall reveal" aria-label="View restaurant interior" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=90" data-caption="Dining Room Interior">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Elegant dining room interior" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Interior</span></div>
+          </button>
+
+          <button class="masonry-item reveal" aria-label="View signature dish" data-src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=90" data-caption="Signature Dish">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Beautifully plated signature dish" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Food</span></div>
+          </button>
+
+          <button class="masonry-item reveal" aria-label="View dessert" data-src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1200&q=90" data-caption="Artisan Desserts">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Artisan dessert plating" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Desserts</span></div>
+          </button>
+
+          <button class="masonry-item wide reveal" aria-label="View restaurant exterior" data-src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&q=90" data-caption="Restaurant Terrace">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Restaurant exterior terrace at night" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Exterior</span></div>
+          </button>
+
+          <button class="masonry-item reveal" aria-label="View chef at work" data-src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=1200&q=90" data-caption="Our Head Chef">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Head chef preparing a dish" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Chef</span></div>
+          </button>
+
+          <button class="masonry-item tall reveal" aria-label="View dining experience" data-src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1200&q=90" data-caption="The Dining Experience">
+            <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Intimate candlelit dining experience" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Dining</span></div>
+          </button>
+
+          <button class="masonry-item reveal" aria-label="View couscous dish" data-src="https://images.unsplash.com/photo-1516684732162-798a0062be99?w=1200&q=90" data-caption="Traditional Couscous Royal">
+            <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?w=600&q=80" alt="Traditional Algerian couscous" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Traditional</span></div>
+          </button>
+
+          <button class="masonry-item reveal" aria-label="View table setting" data-src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=1200&q=90" data-caption="Table Setting">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=600&q=80" alt="Elegant table setting" loading="lazy" />
+            <div class="masonry-overlay"><i class="fas fa-expand-alt" aria-hidden="true"></i><span>Setting</span></div>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image viewer" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-inner">
+          <img id="lightboxImg" src="" alt="" />
+          <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="services section-pad" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">What We Offer</p>
+          <h2 id="services-title" class="section-title">Beyond a Meal</h2>
+          <p class="section-sub">Les Palmiers is the setting for life's most meaningful gatherings.</p>
+        </div>
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-utensils"></i></div>
+            <h3>Family Dining</h3>
+            <p>Welcoming spaces for families of all sizes. Children's menu available, relaxed yet refined.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></div>
+            <h3>Business Meetings</h3>
+            <p>Private dining rooms with A/V capabilities, curated set menus and discreet, professional service.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-birthday-cake"></i></div>
+            <h3>Birthday Celebrations</h3>
+            <p>Bespoke celebration packages with personalised menus, floral décor and a dedicated host.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-ring"></i></div>
+            <h3>Wedding Events</h3>
+            <p>Elegant reception packages for up to 300 guests, from intimate dinners to grand ballroom feasts.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-door-closed"></i></div>
+            <h3>Private Reservations</h3>
+            <p>Exclusive buyout of the entire restaurant for fully private, bespoke dining experiences.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><i class="fas fa-truck"></i></div>
+            <h3>Catering</h3>
+            <p>Full-service catering for corporate events, galas and private celebrations across Constantine.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="testimonials section-pad" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Guest Reviews</p>
+          <h2 id="testimonials-title" class="section-title">What Our Guests Say</h2>
+        </div>
+        <div class="testimonials-slider reveal">
+          <div class="tslider-track" id="tSliderTrack">
+
+            <article class="tcard">
+              <div class="tcard-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <blockquote>"The couscous royal was unlike anything I have tasted outside my grandmother's kitchen. The service is impeccable and the ambiance is simply magical."</blockquote>
+              <div class="tcard-author">
+                <img src="https://i.pravatar.cc/80?img=5" alt="Portrait of Amira Belkacem" loading="lazy" />
+                <div>
+                  <strong>Amira Belkacem</strong>
+                  <span>Constantine, Algeria</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard">
+              <div class="tcard-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <blockquote>"We hosted our company gala here and every detail was perfect. The private dining room, the tasting menu, the staff — all world class. Highly recommended."</blockquote>
+              <div class="tcard-author">
+                <img src="https://i.pravatar.cc/80?img=11" alt="Portrait of Karim Mansouri" loading="lazy" />
+                <div>
+                  <strong>Karim Mansouri</strong>
+                  <span>Algiers, Algeria</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard">
+              <div class="tcard-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <blockquote>"Every anniversary we come back to Les Palmiers. The rack of lamb, the atmosphere, the personalised cake — it never fails to impress. Our favourite place in Algeria."</blockquote>
+              <div class="tcard-author">
+                <img src="https://i.pravatar.cc/80?img=47" alt="Portrait of Nadia and Rafik Boukhatem" loading="lazy" />
+                <div>
+                  <strong>Nadia &amp; Rafik Boukhatem</strong>
+                  <span>Constantine, Algeria</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard">
+              <div class="tcard-stars" aria-label="5 out of 5 stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <blockquote>"As a food critic I visit many restaurants, but Les Palmiers stands apart. The chermoula sea bass is a masterpiece of balance. Truly refined Algerian-Mediterranean cooking."</blockquote>
+              <div class="tcard-author">
+                <img src="https://i.pravatar.cc/80?img=33" alt="Portrait of Sofiane Djaballah" loading="lazy" />
+                <div>
+                  <strong>Sofiane Djaballah</strong>
+                  <span>Food Critic, El Watan</span>
+                </div>
+              </div>
+            </article>
+
+          </div><!-- /tslider-track -->
+
+          <div class="tslider-controls" aria-label="Slider controls">
+            <button class="tslider-btn" id="tPrev" aria-label="Previous review"><i class="fas fa-arrow-left"></i></button>
+            <div class="tslider-dots" id="tDots"></div>
+            <button class="tslider-btn" id="tNext" aria-label="Next review"><i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESERVATION ===== -->
+    <section id="reservation" class="reservation section-pad" aria-labelledby="reservation-title">
+      <div class="container">
+        <div class="reservation-grid">
+          <div class="reservation-text reveal">
+            <p class="section-eyebrow">Book Your Evening</p>
+            <h2 id="reservation-title" class="section-title">Reserve a Table</h2>
+            <p>Join us for an unforgettable evening. Reservations are recommended and can be made up to 60 days in advance. For parties of 10 or more, please contact us directly.</p>
+            <ul class="res-info">
+              <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+213555123456">+213 555 123 456</a></li>
+              <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:reservations@lespalmiers.dz">reservations@lespalmiers.dz</a></li>
+            </ul>
+          </div>
+
+          <form class="reservation-form glass reveal" id="reservationForm" novalidate aria-label="Table reservation form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="res-name" name="name" placeholder="Amira Belkacem" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="res-email">Email <span aria-hidden="true">*</span></label>
+                <input type="email" id="res-email" name="email" placeholder="amira@example.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-phone">Phone <span aria-hidden="true">*</span></label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+213 5XX XXX XXX" required autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="res-guests">Guests <span aria-hidden="true">*</span></label>
+                <select id="res-guests" name="guests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7-9">7–9 Guests</option>
+                  <option value="10+">10+ (Contact us)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Date <span aria-hidden="true">*</span></label>
+                <input type="date" id="res-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="res-time">Time <span aria-hidden="true">*</span></label>
+                <select id="res-time" name="time" required>
+                  <option value="" disabled selected>Select time</option>
+                  <option>12:00</option><option>12:30</option>
+                  <option>13:00</option><option>13:30</option>
+                  <option>19:00</option><option>19:30</option>
+                  <option>20:00</option><option>20:30</option>
+                  <option>21:00</option><option>21:30</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="res-message">Special Requests</label>
+              <textarea id="res-message" name="message" rows="3" placeholder="Dietary requirements, celebration details, seating preferences…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+            <p class="form-note" aria-live="polite" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact section-pad" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Find Us</p>
+          <h2 id="contact-title" class="section-title">Contact &amp; Location</h2>
+        </div>
+        <div class="contact-grid">
+
+          <!-- Info cards -->
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h3>Address</h3>
+                <p>Cité Ali Mendjeli, UV 18<br />Constantine, Algeria</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-phone"></i></div>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+213555123456">+213 555 123 456</a><br /><a href="tel:+213555789012">+213 555 789 012</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:hello@lespalmiers.dz">hello@lespalmiers.dz</a><br /><a href="mailto:reservations@lespalmiers.dz">reservations@lespalmiers.dz</a></p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+              <div>
+                <h3>Opening Hours</h3>
+                <table class="hours-table">
+                  <tr><td>Mon – Thu</td><td>12:00 – 22:00</td></tr>
+                  <tr><td>Fri – Sat</td><td>12:00 – 23:30</td></tr>
+                  <tr><td>Sunday</td><td>13:00 – 21:30</td></tr>
+                </table>
+              </div>
+            </div>
+
+            <!-- Social -->
+            <div class="contact-social">
+              <a href="#" aria-label="Les Palmiers on Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Les Palmiers on Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Les Palmiers on TripAdvisor" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+              <a href="#" aria-label="Les Palmiers on WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="contact-map reveal">
+            <iframe
+              title="Les Palmiers Restaurant location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12764.30!2d6.5!3d36.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f315!2sAli%20Mendjeli%2C%20Constantine!5e0!3m2!1sen!2sdz!4v1700000000000"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo" aria-label="Les Palmiers – Home">
+            <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+            <span class="logo-text">Les <strong>Palmiers</strong></span>
+          </a>
+          <p>A premium dining experience rooted in Algerian tradition and Mediterranean refinement. Located in Ali Mendjeli, Constantine.</p>
+          <div class="contact-social">
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="TripAdvisor" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" aria-label="WhatsApp" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <table class="hours-table">
+            <tr><td>Mon – Thu</td><td>12:00 – 22:00</td></tr>
+            <tr><td>Fri – Sat</td><td>12:00 – 23:30</td></tr>
+            <tr><td>Sunday</td><td>13:00 – 21:30</td></tr>
+          </table>
+          <p class="footer-note"><i class="fas fa-info-circle" aria-hidden="true"></i> Closed on public holidays.</p>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Stay updated with seasonal menus, events and special offers.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate aria-label="Newsletter signup">
+            <input type="email" placeholder="Your email address" required aria-label="Email for newsletter" autocomplete="email" />
+            <button type="submit" aria-label="Subscribe to newsletter"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Les Palmiers Restaurant. All rights reserved. | Ali Mendjeli, Constantine, Algeria</p>
+        <p class="footer-credits">Designed with <i class="fas fa-heart" aria-hidden="true"></i> for fine dining.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <button id="scrollTop" aria-label="Scroll to top" title="Back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
